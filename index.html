@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Internal Portal — Home</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="container">
+    <span>Welcome to the Internal Portal</span>
+    <div class="top-links">
+      <a href="pages/help.html">Help</a>
+      <a href="#">Sign in</a>
+    </div>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="container">
+    <a href="index.html" class="logo">
+      <span class="logo-mark">IP</span>
+      <span>Internal Portal</span>
+    </a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="pages/news.html">News &amp; Highlights</a>
+      <a href="pages/rewards.html">Rewards</a>
+      <a href="pages/knowledge.html">Knowledge</a>
+      <a href="pages/eservices.html">eServices</a>
+      <a href="pages/help.html#chief-line" class="chief-link">Chief Line</a>
+      <a href="pages/dashboard.html">Dashboard</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" title="Notifications">🔔</button>
+      <button class="icon-btn menu-toggle" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<!-- PROMINENT SEARCH AT TOP -->
+<section class="search-hero">
+  <div class="container">
+    <form class="search-wrap" onsubmit="return doSearch(event)">
+      <input id="site-search" type="search" placeholder="Search across the portal — policies, services, people, news…">
+      <button type="submit" class="btn btn-primary">🔍 Search</button>
+    </form>
+    <div class="search-hint">
+      Popular:
+      <a href="pages/eservices.html">Leave request</a>·
+      <a href="pages/knowledge.html">SOPs</a>·
+      <a href="pages/help.html">IT helpdesk</a>·
+      <a href="pages/rewards.html">Monthly quiz</a>
+    </div>
+  </div>
+</section>
+
+<main class="container">
+
+  <!-- HERO / ANNOUNCEMENT SLIDER -->
+  <section class="hero">
+    <div class="slides">
+      <div class="slide active">
+        <div class="slide-content">
+          <span class="eyebrow">Announcement</span>
+          <h1>Welcome to Our New Internal Portal</h1>
+          <p>One platform for news, services, recognitions and resources — built to make your day easier.</p>
+          <a href="pages/news.html" class="btn btn-light">Explore →</a>
+        </div>
+        <div class="slide-visual">🏛️</div>
+      </div>
+      <div class="slide">
+        <div class="slide-content">
+          <span class="eyebrow">This Week</span>
+          <h1>Q4 Town Hall — Save the Date</h1>
+          <p>Join the leadership team for the quarterly all-hands. December 12 at 10:00 AM.</p>
+          <a href="pages/news.html" class="btn btn-light">View details →</a>
+        </div>
+        <div class="slide-visual">🎤</div>
+      </div>
+      <div class="slide">
+        <div class="slide-content">
+          <span class="eyebrow">Recognition</span>
+          <h1>Employee of the Month</h1>
+          <p>Celebrating outstanding contributions across our teams this month.</p>
+          <a href="pages/rewards.html" class="btn btn-light">See winners →</a>
+        </div>
+        <div class="slide-visual">🏆</div>
+      </div>
+    </div>
+    <button class="slider-arrow prev" aria-label="Previous">‹</button>
+    <button class="slider-arrow next" aria-label="Next">›</button>
+    <div class="slider-dots">
+      <button class="active" aria-label="Slide 1"></button>
+      <button aria-label="Slide 2"></button>
+      <button aria-label="Slide 3"></button>
+    </div>
+  </section>
+
+  <!-- VISION & MISSION — interactive split -->
+  <section class="block">
+    <div class="section-head"><h2>Vision &amp; Mission</h2></div>
+    <div class="vm-interactive">
+      <div class="vm-panel vision" tabindex="0">
+        <div class="vm-icon">🎯</div>
+        <h3>Our Vision</h3>
+        <p class="vm-short">To be the leading organization driving innovation, excellence and meaningful impact.</p>
+        <p class="vm-full">A trusted institution where every employee contributes to shaping the future — through bold ideas, disciplined execution, and uncompromising standards across our community and beyond.</p>
+      </div>
+      <div class="vm-panel mission" tabindex="0">
+        <div class="vm-icon">🚀</div>
+        <h3>Our Mission</h3>
+        <p class="vm-short">Empowering our people through collaboration, knowledge and continuous improvement.</p>
+        <p class="vm-full">We deliver services with integrity, invest in our people, and embrace innovation — building an organization that is reliable today and ready for tomorrow.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUICK LINKS — hover dropdowns, placed high -->
+  <section class="block">
+    <div class="section-head"><h2>Quick Links</h2></div>
+    <div class="ql-bar">
+      <div class="ql-item">
+        <button class="ql-trigger"><span>📁 HR Resources</span><span class="caret">▼</span></button>
+        <div class="ql-dropdown">
+          <a href="#">Leave Request</a>
+          <a href="#">Payslips</a>
+          <a href="#">Employee Handbook</a>
+          <a href="#">Training Portal</a>
+        </div>
+      </div>
+      <div class="ql-item">
+        <button class="ql-trigger"><span>💻 IT Support</span><span class="caret">▼</span></button>
+        <div class="ql-dropdown">
+          <a href="#">IT Helpdesk</a>
+          <a href="#">Password Reset</a>
+          <a href="#">Software Catalog</a>
+          <a href="#">VPN Access</a>
+        </div>
+      </div>
+      <div class="ql-item">
+        <button class="ql-trigger"><span>📋 Operations</span><span class="caret">▼</span></button>
+        <div class="ql-dropdown">
+          <a href="#">Security Drills</a>
+          <a href="#">Drone Requests</a>
+          <a href="#">Activation Logs</a>
+          <a href="#">Incident Reports</a>
+        </div>
+      </div>
+      <div class="ql-item">
+        <button class="ql-trigger"><span>📚 Knowledge</span><span class="caret">▼</span></button>
+        <div class="ql-dropdown">
+          <a href="#">Best Practices</a>
+          <a href="#">Lessons Learned</a>
+          <a href="#">Policies &amp; SOPs</a>
+          <a href="#">Templates</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS & WEEKLY HIGHLIGHTS (below Vision/Mission) -->
+  <section class="block">
+    <div class="section-head">
+      <h2>News &amp; Weekly Highlights</h2>
+      <a href="pages/news.html" class="link">View all →</a>
+    </div>
+    <div class="news-grid">
+      <article class="news-main">
+        <div class="img">📰</div>
+        <div class="body">
+          <span class="featured-pill">Featured Story</span>
+          <h3>Quarterly Town Hall: Recap &amp; Highlights</h3>
+          <p style="color:var(--muted);margin-top:8px">Read the full recap of the Q4 town hall — new initiatives, team achievements, and an outlook for the next quarter.</p>
+          <a href="pages/news.html" class="btn btn-ghost" style="margin-top:14px">Read article →</a>
+        </div>
+      </article>
+      <div class="news-side">
+        <a class="news-item"><div class="thumb">🎬</div><div><h5>New Training Video Released</h5><div class="date">Dec 01, 2025</div></div></a>
+        <a class="news-item"><div class="thumb">📅</div><div><h5>Weekly Wrap — Week 48</h5><div class="date">Nov 28, 2025</div></div></a>
+        <a class="news-item"><div class="thumb">🤝</div><div><h5>New Strategic Partnership</h5><div class="date">Nov 25, 2025</div></div></a>
+        <a class="news-item"><div class="thumb">🌱</div><div><h5>Sustainability Initiative</h5><div class="date">Nov 22, 2025</div></div></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- REWARDS (left) + UPCOMING EVENTS (right column) -->
+  <section class="block">
+    <div class="col-2">
+      <div>
+        <div class="section-head">
+          <h2>Rewards &amp; Recognition</h2>
+          <a href="pages/rewards.html" class="link">View all →</a>
+        </div>
+        <div class="rewards-grid">
+          <div class="reward-card">
+            <div class="reward-img">🏅</div>
+            <div class="reward-body">
+              <span class="badge">Employee of the Month</span>
+              <h4>Sarah Al-Mansoori</h4>
+              <p>Recognized for outstanding leadership on the Q4 client delivery program.</p>
+            </div>
+          </div>
+          <div class="reward-card">
+            <div class="reward-img">⭐</div>
+            <div class="reward-body">
+              <span class="badge">Team Award</span>
+              <h4>Operations Team</h4>
+              <p>Achieved a zero-incident milestone across all field activities this quarter.</p>
+            </div>
+          </div>
+          <div class="reward-card">
+            <div class="reward-img">🎖️</div>
+            <div class="reward-body">
+              <span class="badge">Innovation</span>
+              <h4>Khalid Ibrahim</h4>
+              <p>Proposed a process automation that saved 200+ hours per month.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <aside>
+        <div class="events-stack">
+          <div class="stack-head">
+            <h3>📅 Upcoming Events</h3>
+            <a href="#">View all →</a>
+          </div>
+          <div class="event-row">
+            <div class="ev-date"><div class="day">12</div><div class="month">Dec</div></div>
+            <div class="ev-body">
+              <h4>Quarterly Town Hall</h4>
+              <div class="meta"><span>🕐 10:00 AM</span><span>📍 Main Hall</span></div>
+            </div>
+          </div>
+          <div class="event-row">
+            <div class="ev-date"><div class="day">18</div><div class="month">Dec</div></div>
+            <div class="ev-body">
+              <h4>Safety Awareness Campaign</h4>
+              <div class="meta"><span>🕐 All day</span><span>📍 All sites</span></div>
+            </div>
+          </div>
+          <div class="event-row">
+            <div class="ev-date"><div class="day">22</div><div class="month">Dec</div></div>
+            <div class="ev-body">
+              <h4>End of Year Celebration</h4>
+              <div class="meta"><span>🕐 6:00 PM</span><span>📍 Rooftop</span></div>
+            </div>
+          </div>
+          <div class="event-row">
+            <div class="ev-date"><div class="day">05</div><div class="month">Jan</div></div>
+            <div class="ev-body">
+              <h4>Leadership Kick-off 2026</h4>
+              <div class="meta"><span>🕐 9:00 AM</span><span>📍 Auditorium</span></div>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- PINNED ANNOUNCEMENTS (slim, only what's important) -->
+  <section class="block">
+    <div class="section-head">
+      <h2>Pinned Announcements</h2>
+      <a href="pages/news.html" class="link">All updates →</a>
+    </div>
+    <div class="ann-list">
+      <div class="ann-card">
+        <div class="pin">📌 Pinned · HR</div>
+        <div class="date">Dec 02, 2025</div>
+        <h4>New Health &amp; Safety Policy in effect Monday</h4>
+        <p>Updated procedures take effect Monday. Please review the new policy in the resources hub before your shift.</p>
+      </div>
+      <div class="ann-card">
+        <div class="pin">📌 Pinned · IT</div>
+        <div class="date">Nov 29, 2025</div>
+        <h4>Scheduled system maintenance — Saturday 10 PM</h4>
+        <p>Brief service interruptions expected from 10 PM to 2 AM. Save your work in advance.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHIEF LINE BANNER -->
+  <section class="block">
+    <div class="chief-line">
+      <div class="left">
+        <div class="ic">📞</div>
+        <div>
+          <h3>The Chief Line</h3>
+          <p>A direct, confidential channel to leadership — share your ideas, concerns or feedback.</p>
+        </div>
+      </div>
+      <a href="pages/help.html#chief-line" class="btn btn-gold">Open Chief Line →</a>
+    </div>
+  </section>
+
+</main>
+
+<!-- FEEDBACK WIDGET — clearer, labeled -->
+<div class="feedback">
+  <div class="feedback-panel">
+    <h5>Rate your experience</h5>
+    <div class="fb-sub">How is your portal experience today?</div>
+    <div class="feedback-options">
+      <button class="fb-opt" data-mood="happy"><span class="face">😊</span><span>Happy</span></button>
+      <button class="fb-opt" data-mood="neutral"><span class="face">😐</span><span>Neutral</span></button>
+      <button class="fb-opt" data-mood="sad"><span class="face">😞</span><span>Sad</span></button>
+    </div>
+  </div>
+  <button class="feedback-btn" aria-label="Give feedback">
+    <span class="fb-icon">💬</span>
+    <span>Feedback</span>
+  </button>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo" style="color:#fff;margin-bottom:12px"><span class="logo-mark">IP</span><span style="color:#fff">Internal Portal</span></div>
+        <p style="font-size:14px;color:#a3acba;max-width:340px">Your central hub for news, services, recognitions and resources — designed to integrate seamlessly with our SharePoint environment.</p>
+      </div>
+      <div>
+        <h5>Explore</h5>
+        <a href="index.html">Home</a>
+        <a href="pages/news.html">News</a>
+        <a href="pages/rewards.html">Rewards</a>
+        <a href="pages/knowledge.html">Knowledge</a>
+      </div>
+      <div>
+        <h5>Services</h5>
+        <a href="pages/eservices.html">eServices</a>
+        <a href="pages/dashboard.html">Dashboard</a>
+        <a href="pages/help.html">Help &amp; Contact</a>
+      </div>
+      <div>
+        <h5>Support</h5>
+        <a href="#">IT Helpdesk</a>
+        <a href="#">HR Support</a>
+        <a href="pages/help.html#chief-line">Chief Line</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Internal Portal. All rights reserved.</span>
+      <span>Internal use only.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
